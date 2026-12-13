@@ -10,7 +10,7 @@ Independent Black Desert Online companion for Windows 10/11 x64, focused on the 
 - SA World Boss schedule and voice alerts
 - Combo Lab: 32 classes, 58 specializations, preset and custom PvE combos
 - Estimated skill cooldowns based on physical player input
-- World market, price alerts and favorites
+- PvE tier list in Brazilian Portuguese, updated automatically
 - Crystal builds, Khan guide and item lookup
 - Class affinity quiz
 - Optional screen sharing and customizable HUD

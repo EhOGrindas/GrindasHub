@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 1.39.0
+- Tier List PvE no lugar do Mercado, com atualização automática diária.
+- Atualizar aplicativo pelo GitHub: baixa a versão nova sozinho ao abrir.
+- Menu ☰ novo (recolhe em 10 s), cadeado fixo ao lado do menu e ícone de atualizar.
+- Seletor de voz pt-BR (Francisca, Thalita e Antônio); voz do Windows removida.
+- Nomes dos Chefes Mundiais conforme o servidor SA; imagens das classes novas e mais leves.
+
 ## 1.38.1
 - Versão identificada no manifesto e instalador; não há notas específicas para o patch .1 no histórico original.
 
