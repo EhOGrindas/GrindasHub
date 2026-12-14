@@ -52,3 +52,10 @@ Dados e recursos externos consultados pelo aplicativo: [BDO Class Hub](https://w
 [Reporte um problema ou sugira melhorias](https://github.com/EhOGrindas/GrindasHub/issues). Não publique chaves de transmissão, dados pessoais ou logs sem revisar seu conteúdo. Consulte o [histórico](CHANGELOG.md).
 
 Projeto independente, não afiliado à Pearl Abyss. Este repositório destina-se à distribuição de instaladores e documentação, não ao código-fonte do aplicativo.
+
+## Direitos
+
+© 2026 David Majer Filho (EhOGrindas). Todos os direitos reservados. O uso
+pessoal do aplicativo é livre; copiar, redistribuir ou reutilizar o
+aplicativo, seu nome ou sua identidade visual sem autorização não é
+permitido. Detalhes em [LICENSE.md](LICENSE.md).
