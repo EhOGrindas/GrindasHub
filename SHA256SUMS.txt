@@ -1,2 +1,3 @@
 73f74f3895b12ab67e51b9ce7ca4313d0d06b6f4098f06d46f7e698c93faaa75  GrindasHUB-Instalador-v1.38.1.exe
 39bc223cf3ed6fc410dcb93c0b94b4fb462ddde8e071afcf59121c3b8fb51259  GrindasHUB-Instalador-v1.39.0.exe
+74ba6ed1295cda89487240702d5dfbf42d24560380618c4b82b27c8c527a0c85  GrindasHUB-Instalador-v1.40.1.exe

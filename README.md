@@ -1,10 +1,10 @@
 <p align="center"><img src="docs/assets/icon.png" alt="GrindasHUB" width="120"></p>
 <h1 align="center">GrindasHUB</h1>
 <p align="center"><strong>Seu grind. Suas ferramentas. Uma única HUD.</strong></p>
-<p align="center">Black Desert Online · SA · Windows 10/11 x64 · v1.39.0</p>
+<p align="center">Black Desert Online · SA · Windows 10/11 x64 · v1.40.1</p>
 <p align="center"><a href="https://github.com/EhOGrindas/GrindasHub/releases/latest"><strong>⬇ DOWNLOAD PARA WINDOWS</strong></a> · <a href="https://ehogrindas.github.io/GrindasHub/">Site</a> · <a href="README.en.md">English</a></p>
 
-> **Versão pública disponível:** [GrindasHUB v1.39.0](https://github.com/EhOGrindas/GrindasHub/releases/tag/v1.39.0). [Download direto do instalador](https://github.com/EhOGrindas/GrindasHub/releases/download/v1.39.0/GrindasHUB-Instalador-v1.39.0.exe).
+> **Versão pública disponível:** [GrindasHUB v1.40.1](https://github.com/EhOGrindas/GrindasHub/releases/tag/v1.40.1). [Download direto do instalador](https://github.com/EhOGrindas/GrindasHub/releases/download/v1.40.1/GrindasHUB-Instalador-v1.40.1.exe).
 
 ## O que é?
 GrindasHUB é uma ferramenta independente de apoio ao jogador de Black Desert Online, com foco no servidor sul-americano (SA) e na comunidade brasileira. Reúne informações e guias em janelas sobrepostas ao jogo.
@@ -22,7 +22,7 @@ GrindasHUB é uma ferramenta independente de apoio ao jogador de Black Desert On
 **PvP:** guia de combos planejado para versão futura, ainda indisponível nesta versão.
 
 ## Instalação
-1. Abra a [página de versões](https://github.com/EhOGrindas/GrindasHub/releases) e baixe `GrindasHUB-Instalador-v1.39.0.exe`.
+1. Abra a [página de versões](https://github.com/EhOGrindas/GrindasHub/releases) e baixe `GrindasHUB-Instalador-v1.40.1.exe`.
 2. Confira o SHA-256 publicado na versão e execute o instalador somente se confiar na procedência.
 3. Escolha a pasta de instalação e conclua o assistente. A instalação é por usuário, sem elevação; o atalho criado solicita elevação ao abrir o aplicativo.
 4. No BDO, selecione **Janela sem bordas**. Abra o menu ☰ da HUD e escolha uma ferramenta.

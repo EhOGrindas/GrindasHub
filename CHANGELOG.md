@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## 1.40.1
+
+### Novidades
+- Nova tela de Produção: calculadora de fabricação com Culinária, Alquimia, Processamento e Caixas Imperiais, busca, favoritos e preços do mercado SA atualizados automaticamente 1 vez por dia.
+- Linha do combo liberável: arraste cada skill sozinha, com botão Reset para voltar à linha inicial.
+- Pesquisa de classe na tela de Combos.
+
+### Correção de bugs
+- Ícones dos combos agora ficam salvos no aplicativo e carregam na hora, sem depender do site.
+- Aviso de erro de preços da Produção não fica mais grudado na tela.
+- Lista de classes dos Combos abaixo das opções.
+
 ## 1.39.0
 - Tier List PvE no lugar do Mercado, com atualização automática diária.
 - Atualizar aplicativo pelo GitHub: baixa a versão nova sozinho ao abrir.
