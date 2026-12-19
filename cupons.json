@@ -1,0 +1,90 @@
+{
+  "atualizadoEm": "2026-12-19",
+  "fonte": "Notas oficiais do Black Desert SA (sa.playblackdesert.com), conferidas em 19/12/2026",
+  "observacao": "Resgate 1x por Família: Menu (ESC) > Suporte ao Aventureiro (F11) > [Usar Cupons]. Filtrar vencidos pela validade.",
+  "cupons": [
+    {
+      "codigo": "AWAKENINGAGENT",
+      "recompensa": "[Evento] Baú de Traje Premium da Gratidão",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "LOSTCHAPTER",
+      "recompensa": "[Evento] Pacote Econômico (7 Dias)",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "BEYONDTHEVEIL",
+      "recompensa": "[Evento] Bênção de Kamasylve (7 Dias)",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "TOMORROWUNFOLDS",
+      "recompensa": "[Evento] Livro Secreto Lua Minguante (7 Dias)",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "WHISPERSWITHIN",
+      "recompensa": "Bênção da Pedra Cron (3 Dias)",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "FACEWHATREMAINS",
+      "recompensa": "[Evento] Origem Tênue da Devoração Sombria x5",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "THEBALLISCOMING",
+      "recompensa": "Bênção de Elion x10",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "FINALCOUNTDOWN",
+      "recompensa": "Cupom de Expansão de Inventário +8",
+      "validade": "2026-12-31T23:59:00-03:00",
+      "fonte": "https://www.sa.playblackdesert.com/pt-br/News/Detail?groupContentNo=8971"
+    },
+    {
+      "codigo": "26FERRICAEMBLEM",
+      "recompensa": "Registro: Ferrica Rank 8",
+      "validade": "2027-02-04",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    },
+    {
+      "codigo": "26DREAMFERRICA",
+      "recompensa": "Registro: Orphys Lendário (M)",
+      "validade": "2027-02-04",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    },
+    {
+      "codigo": "RADIANTADVENTURE",
+      "recompensa": "Baú de Martelos Preciosos à La Carte x5, Pedra Cron x50.000, Conselho de Valks (+450), Conselho de Valks (+300) x5 e Baú de Cupom de Troca de Arma",
+      "validade": "2027-07-22",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    },
+    {
+      "codigo": "26CALPHEONSCROLL",
+      "recompensa": "Pergaminho da Grande Aventura x10",
+      "validade": "2027-07-22",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    },
+    {
+      "codigo": "26ULTIMATEHAMMER",
+      "recompensa": "Baú de Martelos Supremos à La Carte (escolha 1: Martelo Primordial, Martelo Ancestral ou Martelo da Causalidade)",
+      "validade": "2027-07-22",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    }
+  ]
+}
