@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-19",
-  "fonte": "Notas oficiais do Black Desert SA (sa.playblackdesert.com), conferidas em 19/12/2026",
+  "atualizadoEm": "2026-12-24",
+  "fonte": "Notas oficiais do Black Desert SA (sa.playblackdesert.com), conferidas em 24/12/2026",
   "observacao": "Resgate 1x por Família: Menu (ESC) > Suporte ao Aventureiro (F11) > [Usar Cupons]. Filtrar vencidos pela validade.",
   "cupons": [
     {
@@ -85,6 +85,13 @@
       "validade": "2027-07-22",
       "validadeNota": "antes da manutenção",
       "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9024"
+    },
+    {
+      "codigo": "26PlayersChoice",
+      "recompensa": "[Evento] Baú de Traje Premium da Gratidão x1, Pergaminho de Aumento da Taxa de Drop de Item x10, Livro Secreto Florin x10",
+      "validade": "2027-07-21",
+      "validadeNota": "antes da manutenção",
+      "fonte": "https://www.sa.playblackdesert.com/pt-BR/News/Detail?groupContentNo=9099"
     }
   ]
 }
